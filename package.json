@@ -1,0 +1,12 @@
+{
+  "name": "tambola-game",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install --prefix client && npm install --prefix server",
+    "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server",
+    "start": "npm start --prefix server",
+    "dev:server": "npm start --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  }
+}
